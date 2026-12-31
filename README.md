@@ -1,3 +1,17 @@
+# Weather App
+
+A React app that shows the current weather for a city, using the [OpenWeather API](https://openweathermap.org/api).
+
+## Set up the API key
+
+Create a file named `.env` in the project root:
+
+```
+REACT_APP_OPENWEATHER_KEY=your_key_here
+```
+
+`.env` is ignored by Git. The key is still included in the built site, so use a free key with no billing attached.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
