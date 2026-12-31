@@ -2,7 +2,8 @@
 import axios from "axios";
 const url = "https://api.openweathermap.org/data/2.5/weather";
 
-const key = "39e85e7a40ec8d9f351a123047be48a2";
+// Set REACT_APP_OPENWEATHER_KEY in a local .env file. See the README.
+const key = process.env.REACT_APP_OPENWEATHER_KEY;
 
 const fetchWeather = async (query) => {
   const { data } = await axios.get(url, {
